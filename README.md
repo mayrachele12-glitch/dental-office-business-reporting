@@ -1,4 +1,3 @@
-
 # Dental Office Business Reporting Solution
 
 ## Project Overview
@@ -24,6 +23,12 @@ Develop a database reporting solution that helps dental office stakeholders moni
 
 Designed a relational database with 11 interconnected tables using primary keys and foreign keys to organize patient, staff, appointment, treatment, insurance, invoice, and payment information.
 
+### Entity-Relationship Diagram
+
+The diagram below illustrates the database structure, including its tables, primary keys, foreign keys, and relationships.
+
+![Dental Office Database ER Diagram](dental_office_database_erd.png)
+
 ## Business Reports
 
 Developed five stakeholder-specific reports:
@@ -33,6 +38,11 @@ Developed five stakeholder-specific reports:
 - Upcoming Appointment Reminders
 - Patient Preparation
 - Outstanding Patient Balances
+
+## SQL Files
+
+- [Business Reporting Queries](business_reporting_queries.sql)
+- [Invoice and Treatment Query](invoice_treatment_query.sql)
 
 ## SQL Skills Demonstrated
 
@@ -48,6 +58,6 @@ Developed five stakeholder-specific reports:
 
 Created a database reporting solution that demonstrates how structured data and SQL queries can turn operational and financial records into useful information for business stakeholders.
 
-**Academic Group Project | Portland State University**
+**Academic Project | Portland State University**
 
 BTA 415 | December 2026
